@@ -1,7 +1,7 @@
 
 module "gke" {
   source  = "terraform-google-modules/kubernetes-engine/google//modules/beta-private-cluster"
-  version = "~> 36.3"
+  version = "~> 39.0"
 
   project_id          = var.project_id
   name                = var.cluster_name
